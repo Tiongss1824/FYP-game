@@ -86,7 +86,7 @@ public class ShopManager : MonoBehaviour
     {
         bool canAffordMedicine = WalletManager.Instance != null && WalletManager.Instance.CurrentCash >= medicinePrice;
 
-        if (!hasBoughtMedicine && !canAffordMedicine && notEnoughMoneyLines.Length > 0 && dialogueManager != null)
+        if (!canAffordMedicine && !canAffordMedicine && notEnoughMoneyLines.Length > 0 && dialogueManager != null)
         {
             CloseShop();
             dialogueManager.StartDialogue(merchantName, notEnoughMoneyLines);
@@ -104,6 +104,14 @@ public class ShopManager : MonoBehaviour
         if (WalletManager.Instance.TryBuyMedicine(medicinePrice))
         {
             hasBoughtMedicine = true;
+
+            // NEW: buying the medicine ends the game (fade to black + ending text).
+            // The shop is left open underneath on purpose, so the player stays frozen
+            // and the black screen simply covers it.
+            if (EndingManager.Instance != null)
+            {
+                EndingManager.Instance.PlayEnding();
+            }
         }
 
         if (EventSystem.current != null)

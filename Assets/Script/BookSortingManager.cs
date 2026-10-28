@@ -89,16 +89,19 @@ public class BookSortingManager : MonoBehaviour
         }
     }
 
-    // Wire this to your Close/Cancel button's OnClick(). If the puzzle isn't
-    // finished yet, this resets ALL progress as a small punishment for quitting early.
+    // CHANGED: wire this to your Cancel button's OnClick().
+    // It now only hides the panel. Every piece the player placed stays exactly where
+    // it is (the panel is hidden, not rebuilt), so reopening the puzzle resumes it.
     public void CancelPuzzle()
     {
-        if (isComplete)
-        {
-            // Already done — just let them close it, no punishment
-            CloseSortingUI();
-            return;
-        }
+        CloseSortingUI();
+    }
+
+    // NEW: the old "punishment" behaviour, kept in case you ever want a separate
+    // Restart button. Nothing calls this unless you wire it up yourself.
+    public void ResetPuzzle()
+    {
+        if (isComplete) return;
 
         BookDrag[] allPieces = sortingUIPanel.GetComponentsInChildren<BookDrag>(true);
         foreach (BookDrag piece in allPieces)
@@ -120,8 +123,6 @@ public class BookSortingManager : MonoBehaviour
         {
             slot.ResetSlot();
         }
-
-        CloseSortingUI();
     }
 
     // Called by BookSlot every time ANY piece is dropped into a slot (right or wrong color).

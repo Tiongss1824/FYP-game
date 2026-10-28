@@ -9,6 +9,10 @@ public class DialogueManager : MonoBehaviour
     [Header("UI Elements")]
     public GameObject dialoguePanel;
     public TextMeshProUGUI nameText;
+
+    [Tooltip("Optional: the box/background behind the name. Drag it here if you want it hidden when a dialogue has no speaker name (e.g. the player's own thoughts).")]
+    public GameObject nameBox; // NEW
+
     public TextMeshProUGUI dialogueText;
     public float typingSpeed = 0.04f;
 
@@ -51,6 +55,11 @@ public class DialogueManager : MonoBehaviour
     {
         dialoguePanel.SetActive(true);
         canProceed = false;
+
+        // NEW: no speaker name = hide the name (and its box), so it reads as the player's own thoughts
+        bool hasName = !string.IsNullOrEmpty(npcName);
+        if (nameBox != null) nameBox.SetActive(hasName);
+        nameText.gameObject.SetActive(hasName);
 
         nameText.text = npcName;
         sentences = dialogueLines;
