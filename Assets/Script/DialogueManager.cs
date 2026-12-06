@@ -20,6 +20,10 @@ public class DialogueManager : MonoBehaviour
     public MonoBehaviour interactScript;
     public FirstPersonController playerController;
 
+    [Header("Audio")]
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip voiceBlip;
+
     [HideInInspector] public bool isTyping = false;
 
     // --- NEW: The "Flare Gun" that will signal when dialogue is done ---
@@ -131,8 +135,16 @@ public class DialogueManager : MonoBehaviour
         foreach (char letter in sentence.ToCharArray())
         {
             dialogueText.text += letter;
+            
+            if (!char.IsWhiteSpace(letter) && !char.IsPunctuation(letter) && audioSource != null && voiceBlip != null)
+            {
+                audioSource.pitch = UnityEngine.Random.Range(0.95f, 1.05f);
+                audioSource.PlayOneShot(voiceBlip);
+            }
+
             yield return new WaitForSeconds(typingSpeed);
         }
+
         isTyping = false;
     }
 }

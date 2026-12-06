@@ -98,3 +98,19 @@ The following packages were added:
   com.unity.ide.vscode@1.2.3
   com.unity.recorder@5.1.6
   com.unity.terrain-tools@5.3.2
+
+=== Tue Nov  3 11:01:16 2026
+
+Packages were changed.
+Update Mode: updateDependencies
+
+The following packages were updated:
+  com.unity.postprocessing from version 3.5.0 to 3.5.4
+
+=== Tue Nov  3 11:01:16 2026
+
+Packages were changed.
+Update Mode: mergeDefaultDependencies
+
+The following packages were added:
+  com.unity.postprocessing@3.5.4

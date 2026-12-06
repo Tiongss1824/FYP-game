@@ -1,22 +1,22 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.4/staging' branch; Version is '6000.4.4f1 (360f97ecca93) revision 3542935'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Tiong1824" at "2026-12-06T06:58:12.6203542Z"
 OS: 'Windows 11  (10.0.26200) Professional' Language: 'en' Physical Memory: 32693 MB
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Tiong1824" at "2026-10-28T11:12:57.5002235Z"
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-10-28T11:12:57Z
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 9452, path: "D:/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+Date: 2026-12-06T06:58:12Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 12432, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.2.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
-  Version:                 1.18.3+d7ffd15
-  Session Id:              027da181a2a94293b583155de0a4cedc
-  Correlation Id:          9621a4665ce7da68f5f0e286a33abd2e
-  External correlation Id: 2951311871590985461
+  Version:                 1.19.0+4cc3dda
+  Session Id:              93131c51f4ae447b926b048166ec7944
+  Correlation Id:          d4fc608fc54e5a0f38b2d6a15f6c7664
+  External correlation Id: 4931441854835015161
   Machine Id:              A1s0c6fEpTDN7KDylYhhwDTqc9o=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Tiong1824" (connect: 0.00s, validation: 0.00s, handshake: 0.05s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Tiong1824-notifications" at "2026-10-28T11:12:57.551329Z"
-[Licensing::Module] Licensing Background thread has ended after 0.05s
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Tiong1824" (connect: 0.00s, validation: 0.00s, handshake: 0.07s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Tiong1824-notifications" at "2026-12-06T06:58:12.6901488Z"
+[Licensing::Module] Licensing Background thread has ended after 0.07s
 
 COMMAND LINE ARGUMENTS:
 D:\Unity\Hub\Editor\6000.4.4f1\Editor\Unity.exe
@@ -30,7 +30,7 @@ D:/UnityProject/FYP-game
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-65474
+59453
 -licensingIpc
 LicenseClient-Tiong1824
 -force-d3d12
@@ -79,12 +79,12 @@ D:/UnityProject/FYP-game
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [1328]  Target information:
+Player connection [17988]  Target information:
 
-Player connection [1328]  * "[IP] 192.168.1.2 [Port] 0 [Flags] 2 [Guid] 3813606554 [EditorId] 3813606554 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-ENL0ACT) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [17988]  * "[IP] 192.168.1.19 [Port] 0 [Flags] 2 [Guid] 3266783505 [EditorId] 3266783505 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-ENL0ACT) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [1328] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [1328] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [17988] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [17988] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 5
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -96,7 +96,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 6.50 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 7.18 ms, found 5 plugins.
 Initialize engine version: 6000.4.4f1 (360f97ecca93)
 [Subsystems] Discovering subsystems at path D:/Unity/Hub/Editor/6000.4.4f1/Editor/Data/Resources/UnitySubsystems
 [Subsystems] Discovering subsystems at path D:/UnityProject/FYP-game/Assets
@@ -114,12 +114,12 @@ Initialize mono
 Mono path[0] = 'D:/Unity/Hub/Editor/6000.4.4f1/Editor/Data/Managed'
 Mono path[1] = 'D:/Unity/Hub/Editor/6000.4.4f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'D:/Unity/Hub/Editor/6000.4.4f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56044
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56588
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: D:/Unity/Hub/Editor/6000.4.4f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.000876 seconds.
+Registered in 0.001404 seconds.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -127,23 +127,23 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.365 seconds
-Domain Reload Profiling: 756ms
-	BeginReloadAssembly (114ms)
-	RebuildCommonClasses (36ms)
-	RebuildNativeTypeToScriptingClass (11ms)
-	initialDomainReloadingComplete (50ms)
-	LoadAllAssembliesAndSetupDomain (178ms)
-		LoadAssemblies (112ms)
-		AnalyzeDomain (170ms)
-			TypeCache.Refresh (169ms)
-				TypeCache.ScanAssembly (158ms)
-	FinalizeReload (366ms)
+- Finished resetting the current domain, in  0.478 seconds
+Domain Reload Profiling: 969ms
+	BeginReloadAssembly (139ms)
+	RebuildCommonClasses (43ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (68ms)
+	LoadAllAssembliesAndSetupDomain (224ms)
+		LoadAssemblies (137ms)
+		AnalyzeDomain (213ms)
+			TypeCache.Refresh (212ms)
+				TypeCache.ScanAssembly (196ms)
+	FinalizeReload (480ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (38ms)
-			BeforeProcessingInitializeOnLoad (90ms)
-			ProcessInitializeOnLoadAttributes (104ms)
-			ProcessInitializeOnLoadMethodAttributes (76ms)
+			InitializePlatformSupportModulesInManaged (48ms)
+			BeforeProcessingInitializeOnLoad (102ms)
+			ProcessInitializeOnLoadAttributes (140ms)
+			ProcessInitializeOnLoadMethodAttributes (107ms)
 Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
 ========================================================================
 Worker process is ready to serve import requests
@@ -175,6 +175,8 @@ Assembly Unity.OpenImageIO.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Op
 Assembly Unity.PathTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
 Assembly Unity.PathTracing.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Runtime.Tests.dll not valid. Loading of assembly skipped.
 Assembly Unity.Performance.Profile-Analyzer.EditorTests.dll at Library/ScriptAssemblies/Unity.Performance.Profile-Analyzer.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Postprocessing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Postprocessing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Postprocessing.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.Postprocessing.Runtime.Tests.dll not valid. Loading of assembly skipped.
 Assembly Unity.RenderPipelines.Core.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Tests.dll not valid. Loading of assembly skipped.
 Assembly Unity.RenderPipelines.Core.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Tests.dll not valid. Loading of assembly skipped.
 Assembly Unity.RenderPipelines.Universal.Config.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Editor.Tests.dll not valid. Loading of assembly skipped.
@@ -209,49 +211,189 @@ Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInter
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.744 seconds
-Domain Reload Profiling: 1432ms
-	BeginReloadAssembly (159ms)
+- Finished resetting the current domain, in  0.921 seconds
+Domain Reload Profiling: 1799ms
+	BeginReloadAssembly (201ms)
 		DisableScriptedObjects (6ms)
-		CreateAndSetChildDomain (28ms)
-	RebuildCommonClasses (32ms)
-	RebuildNativeTypeToScriptingClass (11ms)
-	initialDomainReloadingComplete (53ms)
-	LoadAllAssembliesAndSetupDomain (433ms)
-		LoadAssemblies (275ms)
-		AnalyzeDomain (240ms)
-			TypeCache.Refresh (164ms)
-				TypeCache.ScanAssembly (152ms)
-			BuildScriptInfoCaches (62ms)
-			ResolveRequiredComponents (12ms)
-	FinalizeReload (744ms)
+		CreateAndSetChildDomain (35ms)
+	RebuildCommonClasses (48ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (64ms)
+	LoadAllAssembliesAndSetupDomain (551ms)
+		LoadAssemblies (351ms)
+		AnalyzeDomain (309ms)
+			TypeCache.Refresh (210ms)
+				TypeCache.ScanAssembly (195ms)
+			BuildScriptInfoCaches (81ms)
+			ResolveRequiredComponents (17ms)
+	FinalizeReload (921ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (135ms)
-			ProcessInitializeOnLoadAttributes (330ms)
-			ProcessInitializeOnLoadMethodAttributes (70ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
+			BeforeProcessingInitializeOnLoad (157ms)
+			ProcessInitializeOnLoadAttributes (418ms)
+			ProcessInitializeOnLoadMethodAttributes (85ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
 WARNING: Shader Unsupported: 'Hidden/Builtin_TerrainVisualization' - All subshaders removed
 WARNING: Shader Did you use #pragma only_renderers and omit this platform?
 WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
-Unloading 37 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6765 unused Assets / (7.9 MB). Loaded Objects now: 7652.
-Memory consumption went from 172.3 MB to 164.4 MB.
-Total: 9.114000 ms (FindLiveObjects: 0.675400 ms CreateObjectMapping: 0.677800 ms MarkObjects: 4.917800 ms  DeleteObjects: 2.841000 ms)
+Unloading 49 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6877 unused Assets / (8.9 MB). Loaded Objects now: 7782.
+Memory consumption went from 178.2 MB to 169.3 MB.
+Total: 9.609900 ms (FindLiveObjects: 0.672600 ms CreateObjectMapping: 0.368700 ms MarkObjects: 4.993600 ms  DeleteObjects: 3.572100 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 1050923.118238 seconds.
-  path: Assets/Scenes/MainScene.unity
-  importAddress: Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scenes/MainScene.unity using Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'de50f9be1a7b6bf82821945a936fd4db') in 0.0923497 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=404e3573af2242216820b1e737534aa9 DependenciesID=f81ced26ba8dd6d438699d73152c62c3 StaticDependenciesID=c5428dc418dc37a35b47c7f7090d7822 
+  Time since last request: 567639.072830 seconds.
+  path: Assets/Classic Footstep SFX/Ground/Ground_running_loop0.wav
+  importAddress: Guid(b2c305fdeefa5194eaa2c69a95a9ae77) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Classic Footstep SFX/Ground/Ground_running_loop0.wav using Guid(b2c305fdeefa5194eaa2c69a95a9ae77) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ca7a1f7084a103ef32b1dcfb908e7362') in 0.105667 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1a35604c0bcf0dcd3c8510fad6c1b62b DependenciesID=3c095e6988e3d3c94a78e3b8e767b730 StaticDependenciesID=f392cc973590d3e92cc0f115fc9334af 
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 5695.521426 seconds.
-  path: Assets/Scenes/MainScene.unity
-  importAddress: Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scenes/MainScene.unity using Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5149ef78f6197dff11e1c5214bcd9e18') in 0.0150702 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5bb9929e2049806770ae53273646684b DependenciesID=332d42a9a9964cb5234ef1a67d2ace2b StaticDependenciesID=a7e76cc363032c18d5fcb9d375f44394 
+  Time since last request: 0.000023 seconds.
+  path: Assets/Classic Footstep SFX/Ground/Ground_Running_loop2.wav
+  importAddress: Guid(027c416d83fd7094f8a75bb58d331ea3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Classic Footstep SFX/Ground/Ground_Running_loop2.wav using Guid(027c416d83fd7094f8a75bb58d331ea3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fd50ad8d0b711c03d57da8b059eee136') in 0.0130247 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7dbc09ea05e7a288023e380cabe8d074 DependenciesID=cb3e2b92855f4308edf2e755b2b310e4 StaticDependenciesID=9bf939adb41e04b52f3367f0d6a69394 
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Classic Footstep SFX/Sliding_on_ground2.wav
+  importAddress: Guid(4a2772599b7a7d64b98ba0c3ffbc6c19) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Classic Footstep SFX/Sliding_on_ground2.wav using Guid(4a2772599b7a7d64b98ba0c3ffbc6c19) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b112ff0a440e5965eb8bafa4a97254d7') in 0.0107445 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e6cd93b68e68d453f09c4cfd4359d7fe DependenciesID=aa91b26a038056b67832d5f84a4042a6 StaticDependenciesID=328f2ae5de04acebee425d6f070216c4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Classic Footstep SFX/Sliding_on_ground1.wav
+  importAddress: Guid(6233c85216cd1854e8d87991c7568256) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Classic Footstep SFX/Sliding_on_ground1.wav using Guid(6233c85216cd1854e8d87991c7568256) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '56abe40303e149db9d1f591477e6e364') in 0.0112993 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=36e9b83177fe696f9bd2ec72f8b9caae DependenciesID=58b13d3e6ab0ca345237a9324892576e StaticDependenciesID=680853f681cf751233b27f7a897fd997 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Classic Footstep SFX/Floor/Floor_step9.wav
+  importAddress: Guid(209ae35949b251d4a83610a1e5992a2f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Classic Footstep SFX/Floor/Floor_step9.wav using Guid(209ae35949b251d4a83610a1e5992a2f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5c6caa79fbd33702fe341953519be7d3') in 0.0081755 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d6b3ca840cf5de7f5f7fe60d1c89def3 DependenciesID=22bdc40f55be5a7ad492d4a77135ab67 StaticDependenciesID=d545f2b6252a96787ba139e91646b705 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Classic Footstep SFX/Rocky_ground/Rocky_ground_running_loop0.wav
+  importAddress: Guid(e4a4b3127e73a224e8642269968168d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Classic Footstep SFX/Rocky_ground/Rocky_ground_running_loop0.wav using Guid(e4a4b3127e73a224e8642269968168d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '91104917e8c5b5b45ef2dfabdc9f330c') in 0.0110305 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=17a3b5dee9814dee273d36e64275afcf DependenciesID=b3337259611aeeba8da874cc1a35e07d StaticDependenciesID=c8381b7d18a19b5e8bcaa66c4241034f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Classic Footstep SFX/Floor/Floor_step8.wav
+  importAddress: Guid(b8da35185c17df440a0d9e0309ac22a3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Classic Footstep SFX/Floor/Floor_step8.wav using Guid(b8da35185c17df440a0d9e0309ac22a3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2193724ed7be378b9c6559aae714f32f') in 0.0067723 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d4220225e51501567c83a9b5c6570c01 DependenciesID=b4ae5d5f785e0823c4be8c903b775017 StaticDependenciesID=89032c0941dc1dadce3add65c4b8d42f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Classic Footstep SFX/Ground/Ground_Step3.wav
+  importAddress: Guid(8ff53086d637af8478c1408b78b3dd05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Classic Footstep SFX/Ground/Ground_Step3.wav using Guid(8ff53086d637af8478c1408b78b3dd05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c3c0e654f6e42c7a3d3fa4583fd83f1f') in 0.0060692 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0ff4d8a85308574638ae8ce5c86acf68 DependenciesID=6065d7ae2af321acd1060e54f28ca580 StaticDependenciesID=0a8dac5cefd7971bc45242662b469d34 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Classic Footstep SFX/Sliding_on_ground5.wav
+  importAddress: Guid(e353574aee6cacc4badcd5ac34123e20) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Classic Footstep SFX/Sliding_on_ground5.wav using Guid(e353574aee6cacc4badcd5ac34123e20) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '90272ea54516bd1314c861b9d04f3b9a') in 0.0081394 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=72de12b22b48b716751cf6de374fe41c DependenciesID=f2a1f6a5ad0ea9e98aa2fca4a95e6312 StaticDependenciesID=15a9733dcb7d7adff2ed7298de1a5b7f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Classic Footstep SFX/Floor/Floor_step3.wav
+  importAddress: Guid(2921c47b0bdded540b5b813c1e60001c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Classic Footstep SFX/Floor/Floor_step3.wav using Guid(2921c47b0bdded540b5b813c1e60001c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '935868150b07eb97754920aeb0a110f2') in 0.0066542 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=aea6dcd860962a9378768bc03ba97ccd DependenciesID=e1439718154cc7078fa257561a1a5b2f StaticDependenciesID=81e959a42aaffcfa0666b98aa2d66713 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Classic Footstep SFX/Forest ground/Forest_ground_jump0.wav
+  importAddress: Guid(c025c43d1749af5469c7dd8af13e162f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Classic Footstep SFX/Forest ground/Forest_ground_jump0.wav using Guid(c025c43d1749af5469c7dd8af13e162f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '84384fa8241bcff210478ec3fb02f093') in 0.0089624 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=88ab811e0fb2fe440acd236dbdf89a77 DependenciesID=19a5aa3028d1f997c1ce90ac036927fe StaticDependenciesID=de7825733da73eeae2e20517bea12b6c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Classic Footstep SFX/Rocky_ground/Rocky_ground_running_loop2.wav
+  importAddress: Guid(ac523206fef37f54d94ac272b21c9dc0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Classic Footstep SFX/Rocky_ground/Rocky_ground_running_loop2.wav using Guid(ac523206fef37f54d94ac272b21c9dc0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '30cc66058eccf3dc9db5c92174d5f040') in 0.0098242 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ac97b2409781ecbb5c42f3f700e45245 DependenciesID=dff9dc493042d20cceba74475b8b4b03 StaticDependenciesID=1bd093b7690fdac686955ce38985b0e3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Classic Footstep SFX/Rocky_ground/Rocky_ground_jump0.wav
+  importAddress: Guid(622f42e8d781b8a44b119174e4ed9708) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Classic Footstep SFX/Rocky_ground/Rocky_ground_jump0.wav using Guid(622f42e8d781b8a44b119174e4ed9708) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '580c08dcc497424e6b2c2f2d33ec42bc') in 0.0075473 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=713d1b447864e218d2d46144453efb86 DependenciesID=12f7df80f2d59a9c57db6d86398d9c90 StaticDependenciesID=acb8ecd23bc0c9f23346034e612eed9e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Classic Footstep SFX/Forest ground/Forest_ground_jump1.wav
+  importAddress: Guid(65713fdea647c1949961f91d42bed416) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Classic Footstep SFX/Forest ground/Forest_ground_jump1.wav using Guid(65713fdea647c1949961f91d42bed416) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'bd3a1ad9452f628eef630094d02c5f8f') in 0.007954 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8fb84a7dcdb3b7fd6fbfe811e8132593 DependenciesID=2c0aaf05fc35e94cf5d4f80e3b71339c StaticDependenciesID=3bed24ff146928bc3f717680bf39d416 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Classic Footstep SFX/Floor/Floor_step12.wav
+  importAddress: Guid(9a7a2d7c3f0efa7408e14bd09744808d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Classic Footstep SFX/Floor/Floor_step12.wav using Guid(9a7a2d7c3f0efa7408e14bd09744808d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '20afc9fc7ddea95810a2c3c801fc30e4') in 0.0075249 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=17af2751dbac6195ca3eb69e1a04dcd1 DependenciesID=54098888da466b95741ed1b266c979e2 StaticDependenciesID=434e459b7575539990632ae4f5717285 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Classic Footstep SFX/Floor/Floor_step20.wav
+  importAddress: Guid(b70d04f1f7e251b4f8629b271d71c623) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Classic Footstep SFX/Floor/Floor_step20.wav using Guid(b70d04f1f7e251b4f8629b271d71c623) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd2f9573748d4169fbdbc5d6049e925ac') in 0.0064913 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=85e0ca5027bafa7452bc3f6f456e740c DependenciesID=b6cf1bd8c7bddea233f7ee1abda3e5b3 StaticDependenciesID=06aabb42db3fc30085e3f08f83d8d79e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Classic Footstep SFX/Forest ground/Forest_ground_step4.wav
+  importAddress: Guid(b3e9cdac26b78934197456d8199e30bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Classic Footstep SFX/Forest ground/Forest_ground_step4.wav using Guid(b3e9cdac26b78934197456d8199e30bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '38a5f253b5bc503c73e43694142d8dbb') in 0.0072875 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5ae3ef1536b524d35c67db8997a0027f DependenciesID=38a41cc5dd36e13e4f7fe1ad61230946 StaticDependenciesID=e4e98078b389a74d635be339e5ca2b42 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Classic Footstep SFX/Forest ground/Forest_ground_running_loop.wav
+  importAddress: Guid(7a1da8275935858428d3af22a10ab810) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Classic Footstep SFX/Forest ground/Forest_ground_running_loop.wav using Guid(7a1da8275935858428d3af22a10ab810) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3e4675366f9daf61ad12973e0ad4bfb7') in 0.0108955 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6b5046c4d629b05fe414a0fa7d80aed4 DependenciesID=7e17aab3ef9b17a49f95651885844d38 StaticDependenciesID=74bb4e2f703c14005b1e9da6581297e4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Classic Footstep SFX/Rocky_ground/Rocky_ground_step4.wav
+  importAddress: Guid(294e5ecef1c038f4eaaaad457cad5981) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Classic Footstep SFX/Rocky_ground/Rocky_ground_step4.wav using Guid(294e5ecef1c038f4eaaaad457cad5981) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '78573159feb4cb024241d1663f3e9ba7') in 0.0076015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a5f1b47bc9a0f7cd52f8d3fb53ba7557 DependenciesID=5866364b1b8a2c3bcfeeaff0646957c3 StaticDependenciesID=c121ccabd280a19b33accdee8c9669d1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

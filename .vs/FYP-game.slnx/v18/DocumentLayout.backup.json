@@ -3,6 +3,42 @@
   "WorkspaceRootPath": "D:\\UnityProject\\FYP-game\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unityproject\\fyp-game\\assets\\script\\playerfootsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\playerfootsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unityproject\\fyp-game\\assets\\script\\dialoguemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\dialoguemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unityproject\\fyp-game\\assets\\script\\cinematictrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\cinematictrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unityproject\\fyp-game\\assets\\script\\dogwalking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\dogwalking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unityproject\\fyp-game\\assets\\script\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unityproject\\fyp-game\\assets\\script\\intromanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\intromanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unityproject\\fyp-game\\assets\\script\\settingsmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\settingsmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unityproject\\fyp-game\\assets\\script\\shopmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\shopmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unityproject\\fyp-game\\assets\\script\\endingmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\endingmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unityproject\\fyp-game\\assets\\script\\booksortingmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\booksortingmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -21,14 +57,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unityproject\\fyp-game\\assets\\script\\merchantnpc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\merchantnpc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unityproject\\fyp-game\\assets\\script\\shopmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\shopmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unityproject\\fyp-game\\assets\\script\\cinematictrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\cinematictrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\unityproject\\fyp-game\\assets\\script\\npctalk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -59,19 +87,116 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "BookSortingManager.cs",
-              "DocumentMoniker": "D:\\UnityProject\\FYP-game\\Assets\\Script\\BookSortingManager.cs",
-              "RelativeDocumentMoniker": "Assets\\Script\\BookSortingManager.cs",
-              "ToolTip": "D:\\UnityProject\\FYP-game\\Assets\\Script\\BookSortingManager.cs",
-              "RelativeToolTip": "Assets\\Script\\BookSortingManager.cs",
-              "ViewState": "AgIAAKoAAAAAAAAAAAAiwK0AAAABAAAAAAAAAA==",
+              "Title": "PlayerFootsteps.cs",
+              "DocumentMoniker": "D:\\UnityProject\\FYP-game\\Assets\\Script\\PlayerFootsteps.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PlayerFootsteps.cs",
+              "ToolTip": "D:\\UnityProject\\FYP-game\\Assets\\Script\\PlayerFootsteps.cs",
+              "RelativeToolTip": "Assets\\Script\\PlayerFootsteps.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-14T09:19:33.417Z",
+              "WhenOpened": "2026-12-04T06:22:38.263Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "CinematicTrigger.cs",
+              "DocumentMoniker": "D:\\UnityProject\\FYP-game\\Assets\\Script\\CinematicTrigger.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\CinematicTrigger.cs",
+              "ToolTip": "D:\\UnityProject\\FYP-game\\Assets\\Script\\CinematicTrigger.cs",
+              "RelativeToolTip": "Assets\\Script\\CinematicTrigger.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAADwv1gAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-01T03:22:50.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DogWalking.cs",
+              "DocumentMoniker": "D:\\UnityProject\\FYP-game\\Assets\\Script\\DogWalking.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\DogWalking.cs",
+              "ToolTip": "D:\\UnityProject\\FYP-game\\Assets\\Script\\DogWalking.cs",
+              "RelativeToolTip": "Assets\\Script\\DogWalking.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAiwEkAAACJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T04:29:55.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "D:\\UnityProject\\FYP-game\\Assets\\Script\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PlayerMovement.cs",
+              "ToolTip": "D:\\UnityProject\\FYP-game\\Assets\\Script\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\Script\\PlayerMovement.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAADwv1EAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T05:55:32.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DialogueManager.cs",
+              "DocumentMoniker": "D:\\UnityProject\\FYP-game\\Assets\\Script\\DialogueManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\DialogueManager.cs",
+              "ToolTip": "D:\\UnityProject\\FYP-game\\Assets\\Script\\DialogueManager.cs",
+              "RelativeToolTip": "Assets\\Script\\DialogueManager.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAgwIsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-15T06:13:53.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IntroManager.cs",
+              "DocumentMoniker": "D:\\UnityProject\\FYP-game\\Assets\\Script\\IntroManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\IntroManager.cs",
+              "ToolTip": "D:\\UnityProject\\FYP-game\\Assets\\Script\\IntroManager.cs",
+              "RelativeToolTip": "Assets\\Script\\IntroManager.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAADwv8gAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-15T06:08:00.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SettingsManager.cs",
+              "DocumentMoniker": "D:\\UnityProject\\FYP-game\\Assets\\Script\\SettingsManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\SettingsManager.cs",
+              "ToolTip": "D:\\UnityProject\\FYP-game\\Assets\\Script\\SettingsManager.cs",
+              "RelativeToolTip": "Assets\\Script\\SettingsManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-15T06:01:25.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EndingManager.cs",
+              "DocumentMoniker": "D:\\UnityProject\\FYP-game\\Assets\\Script\\EndingManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\EndingManager.cs",
+              "ToolTip": "D:\\UnityProject\\FYP-game\\Assets\\Script\\EndingManager.cs",
+              "RelativeToolTip": "Assets\\Script\\EndingManager.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAmwNgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-15T04:05:03.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BookSortingManager.cs",
+              "DocumentMoniker": "D:\\UnityProject\\FYP-game\\Assets\\Script\\BookSortingManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\BookSortingManager.cs",
+              "ToolTip": "D:\\UnityProject\\FYP-game\\Assets\\Script\\BookSortingManager.cs",
+              "RelativeToolTip": "Assets\\Script\\BookSortingManager.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAADwv60AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-14T09:19:33.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "BookSlot.cs",
               "DocumentMoniker": "D:\\UnityProject\\FYP-game\\Assets\\Script\\BookSlot.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\BookSlot.cs",
@@ -79,12 +204,11 @@
               "RelativeToolTip": "Assets\\Script\\BookSlot.cs",
               "ViewState": "AgIAABQAAAAAAAAAAAAAwEUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-14T09:19:23.485Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-14T09:19:23.485Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 12,
               "Title": "BookDrag.cs",
               "DocumentMoniker": "D:\\UnityProject\\FYP-game\\Assets\\Script\\BookDrag.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\BookDrag.cs",
@@ -92,12 +216,11 @@
               "RelativeToolTip": "Assets\\Script\\BookDrag.cs",
               "ViewState": "AgIAAEEAAAAAAAAAAAAmwHEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-14T09:19:10.389Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-14T09:19:10.389Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 13,
               "Title": "MerchantNpc.cs",
               "DocumentMoniker": "D:\\UnityProject\\FYP-game\\Assets\\Script\\MerchantNpc.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\MerchantNpc.cs",
@@ -105,24 +228,11 @@
               "RelativeToolTip": "Assets\\Script\\MerchantNpc.cs",
               "ViewState": "AgIAABYAAAAAAAAAAAA0wDgAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-01T05:23:46.315Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-01T05:23:46.315Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "CinematicTrigger.cs",
-              "DocumentMoniker": "D:\\UnityProject\\FYP-game\\Assets\\Script\\CinematicTrigger.cs",
-              "RelativeDocumentMoniker": "Assets\\Script\\CinematicTrigger.cs",
-              "ToolTip": "D:\\UnityProject\\FYP-game\\Assets\\Script\\CinematicTrigger.cs",
-              "RelativeToolTip": "Assets\\Script\\CinematicTrigger.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-01T03:22:50.987Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 10,
               "Title": "TaskManager.cs",
               "DocumentMoniker": "D:\\UnityProject\\FYP-game\\Assets\\Script\\TaskManager.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\TaskManager.cs",
@@ -130,12 +240,11 @@
               "RelativeToolTip": "Assets\\Script\\TaskManager.cs",
               "ViewState": "AgIAAPYAAAAAAAAAAADwvxkBAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-29T15:35:40.073Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-09-29T15:35:40.073Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 15,
               "Title": "WalletManager.cs",
               "DocumentMoniker": "D:\\UnityProject\\FYP-game\\Assets\\Script\\WalletManager.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\WalletManager.cs",
@@ -147,7 +256,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 16,
               "Title": "MemoryCardGame.cs",
               "DocumentMoniker": "D:\\UnityProject\\FYP-game\\Assets\\Script\\MemoryCardGame.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\MemoryCardGame.cs",
@@ -159,19 +268,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "ShopManager.cs",
               "DocumentMoniker": "D:\\UnityProject\\FYP-game\\Assets\\Script\\ShopManager.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\ShopManager.cs",
               "ToolTip": "D:\\UnityProject\\FYP-game\\Assets\\Script\\ShopManager.cs",
               "RelativeToolTip": "Assets\\Script\\ShopManager.cs",
-              "ViewState": "AgIAAEQAAAAAAAAAAADwv1gAAABxAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-28T02:31:56.688Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 14,
               "Title": "NpcTalk.cs",
               "DocumentMoniker": "D:\\UnityProject\\FYP-game\\Assets\\Script\\NpcTalk.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\NpcTalk.cs",
@@ -183,7 +292,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 17,
               "Title": "Task4Timer.cs",
               "DocumentMoniker": "D:\\UnityProject\\FYP-game\\Assets\\Script\\Task4Timer.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\Task4Timer.cs",
