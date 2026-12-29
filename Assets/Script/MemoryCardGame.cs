@@ -14,18 +14,22 @@ public class MemoryCardGame : MonoBehaviour
     [Tooltip("Must be even. 20 cards = 10 pairs.")]
     [SerializeField] private int totalCards = 20;
     [SerializeField] private int columns = 5;
-    [SerializeField] private Vector2 cellSize = new Vector2(100f, 130f);
+    [SerializeField] private Vector2 cellSize = new Vector2(110f, 140f);
     [SerializeField] private Vector2 spacing = new Vector2(15f, 15f);
 
     [Header("Card Sprites (optional)")]
     [Tooltip("One sprite per pair, in order (need at least totalCards / 2). Leave empty to use letters A, B, C...")]
     [SerializeField] private Sprite[] faceSprites;
+    [Tooltip("Zoom factor for face sprites to crop out extra transparent padding.")]
+    [Range(1f, 3.5f)]
+    [SerializeField] private float faceZoom = 1.8f;
     [Tooltip("Optional picture for the face-down side of every card. Leave empty for a plain coloured card.")]
     [SerializeField] private Sprite backSprite;
 
-    [Header("Colours (used when no sprites are assigned, and for the matched tint)")]
+    [Header("Colours")]
     [SerializeField] private Color backColor = new Color(0.2f, 0.35f, 0.6f);
-    [SerializeField] private Color faceColor = new Color(0.95f, 0.95f, 0.95f);
+    [SerializeField] private Color faceColor = Color.white;
+    [SerializeField] private Color borderColor = new Color(0.2f, 0.2f, 0.2f, 0.9f);
     [SerializeField] private Color matchedColor = new Color(0.65f, 0.95f, 0.65f);
 
     [Header("Timing")]
@@ -43,6 +47,9 @@ public class MemoryCardGame : MonoBehaviour
         public bool matched;
         public Sprite faceSprite;
         public Image background;
+        public Image faceBg;
+        public Image icon;
+        public Outline outline;
         public TextMeshProUGUI label;
     }
 
@@ -106,11 +113,21 @@ public class MemoryCardGame : MonoBehaviour
 
     private void CreateCard(int id)
     {
-        GameObject go = new GameObject("Card", typeof(RectTransform), typeof(Image), typeof(Button));
+        // Mask clips FaceBG and Icon to the exact non-transparent silhouette of backSprite
+        GameObject go = new GameObject("Card", typeof(RectTransform), typeof(Image), typeof(Button), typeof(Mask), typeof(Outline));
         go.transform.SetParent(transform, false);
 
         Image bg = go.GetComponent<Image>();
-        bg.preserveAspect = true;
+        bg.preserveAspect = false;
+
+        Mask mask = go.GetComponent<Mask>();
+        mask.showMaskGraphic = true;
+
+        // Keep Outline state fixed so card dimensions never shift when flipping
+        Outline outline = go.GetComponent<Outline>();
+        outline.effectColor = borderColor;
+        outline.effectDistance = new Vector2(2f, -2f);
+        outline.enabled = backSprite == null;
 
         Button btn = go.GetComponent<Button>();
         btn.targetGraphic = bg;
@@ -119,7 +136,26 @@ public class MemoryCardGame : MonoBehaviour
         nav.mode = Navigation.Mode.None;
         btn.navigation = nav;
 
-        // text (letter, or "?" while face down) - only used when there is no sprite
+        // Solid white card front rendered on top of backSprite and clipped by Mask
+        GameObject faceBgGO = new GameObject("FaceBG", typeof(RectTransform), typeof(Image));
+        faceBgGO.transform.SetParent(go.transform, false);
+        Stretch(faceBgGO.GetComponent<RectTransform>(), 0f);
+        Image faceBg = faceBgGO.GetComponent<Image>();
+        faceBg.sprite = null;
+        faceBg.color = faceColor;
+        faceBg.raycastTarget = false;
+
+        // Child image sits on top of FaceBG so the medicine icon stays un-tinted on match
+        GameObject iconGO = new GameObject("Icon", typeof(RectTransform), typeof(Image));
+        iconGO.transform.SetParent(go.transform, false);
+        RectTransform iconRT = iconGO.GetComponent<RectTransform>();
+        Stretch(iconRT, 0f);
+        iconRT.pivot = new Vector2(0.5f, 0.5f);
+        Image icon = iconGO.GetComponent<Image>();
+        icon.preserveAspect = true;
+        icon.raycastTarget = false;
+
+        // Text (letter, or "?" while face down) - only used when there is no sprite
         GameObject labelGO = new GameObject("Label", typeof(RectTransform), typeof(TextMeshProUGUI));
         labelGO.transform.SetParent(go.transform, false);
         Stretch(labelGO.GetComponent<RectTransform>(), 0f);
@@ -136,6 +172,9 @@ public class MemoryCardGame : MonoBehaviour
             id = id,
             faceSprite = face,
             background = bg,
+            faceBg = faceBg,
+            icon = icon,
+            outline = outline,
             label = label
         };
         Hide(card);
@@ -171,8 +210,17 @@ public class MemoryCardGame : MonoBehaviour
 
             a.matched = true;
             b.matched = true;
-            a.background.color = matchedColor;
-            b.background.color = matchedColor;
+
+            if (backSprite != null)
+            {
+                a.faceBg.color = matchedColor;
+                b.faceBg.color = matchedColor;
+            }
+            else
+            {
+                a.background.color = matchedColor;
+                b.background.color = matchedColor;
+            }
             matchedPairs++;
 
             if (matchedPairs >= totalPairs)
@@ -196,16 +244,32 @@ public class MemoryCardGame : MonoBehaviour
     {
         card.revealed = true;
 
+        if (backSprite != null)
+        {
+            // Keep backSprite assigned so Mask clips FaceBG and Icon to the exact card-back silhouette
+            card.background.sprite = backSprite;
+            card.background.color = Color.white;
+            card.faceBg.gameObject.SetActive(true);
+            card.faceBg.color = faceColor;
+        }
+        else
+        {
+            card.faceBg.gameObject.SetActive(false);
+            card.background.sprite = null;
+            card.background.color = faceColor;
+        }
+
         if (card.faceSprite != null)
         {
-            card.background.sprite = card.faceSprite;
-            card.background.color = Color.white;
+            card.icon.gameObject.SetActive(true);
+            card.icon.sprite = card.faceSprite;
+            card.icon.color = Color.white;
+            card.icon.rectTransform.localScale = new Vector3(faceZoom, faceZoom, 1f);
             card.label.text = "";
         }
         else
         {
-            card.background.sprite = null;
-            card.background.color = faceColor;
+            card.icon.gameObject.SetActive(false);
             card.label.text = card.id < 26 ? ((char)('A' + card.id)).ToString() : (card.id + 1).ToString();
             card.label.color = new Color(0.15f, 0.15f, 0.15f);
         }
@@ -214,6 +278,8 @@ public class MemoryCardGame : MonoBehaviour
     private void Hide(Card card)
     {
         card.revealed = false;
+        card.faceBg.gameObject.SetActive(false);
+        card.icon.gameObject.SetActive(false);
 
         if (backSprite != null)
         {

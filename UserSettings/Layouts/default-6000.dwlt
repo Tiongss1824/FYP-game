@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 2560
     height: 1397
   m_ShowMode: 4
-  m_Title: Hierarchy
+  m_Title: Game
   m_RootView: {fileID: 2}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -209,7 +209,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 1
   m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: SceneView
+  m_Name: GameView
   m_EditorClassIdentifier: 
   m_Children: []
   m_Position:
@@ -218,14 +218,14 @@ MonoBehaviour:
     y: 0
     width: 1471
     height: 794
-  m_MinSize: {x: 202, y: 226}
-  m_MaxSize: {x: 4002, y: 4026}
-  m_ActualView: {fileID: 15}
+  m_MinSize: {x: 200, y: 200}
+  m_MaxSize: {x: 4000, y: 4000}
+  m_ActualView: {fileID: 13}
   m_Panes:
   - {fileID: 15}
   - {fileID: 13}
-  m_Selected: 0
-  m_LastSelected: 1
+  m_Selected: 1
+  m_LastSelected: 0
 --- !u!114 &10
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -272,8 +272,8 @@ MonoBehaviour:
     y: 0
     width: 605
     height: 1341
-  m_MinSize: {x: 276, y: 76}
-  m_MaxSize: {x: 4001, y: 4026}
+  m_MinSize: {x: 275, y: 50}
+  m_MaxSize: {x: 4000, y: 4000}
   m_ActualView: {fileID: 18}
   m_Panes:
   - {fileID: 18}
@@ -616,7 +616,7 @@ MonoBehaviour:
     m_HSlider: 0
     m_VSlider: 0
     m_IgnoreScrollWheelUntilClicked: 0
-    m_EnableMouseInput: 0
+    m_EnableMouseInput: 1
     m_EnableSliderZoomHorizontal: 0
     m_EnableSliderZoomVertical: 0
     m_UniformScale: 1
@@ -693,14 +693,17 @@ MonoBehaviour:
       m_LastClickedID:
         m_Data: 0
       m_ExpandedIDs:
-      - m_Data: -11194
-      - m_Data: -1810
+      - m_Data: -41810
+      - m_Data: -41424
+      - m_Data: -30838
+      - m_Data: -30766
       - m_Data: -1436
-      - m_Data: 50960
-      - m_Data: 51054
-      - m_Data: 51790
-      - m_Data: 52692
-      - m_Data: 52744
+      - m_Data: 50770
+      - m_Data: 50780
+      - m_Data: 51248
+      - m_Data: 51496
+      - m_Data: 52240
+      - m_Data: 52606
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1294,9 +1297,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: -65.44669, y: -8.890558, z: 69.39334}
+    m_Target: {x: -43.87187, y: 5.296444, z: -33.105988}
     speed: 2
-    m_Value: {x: -65.44669, y: -8.890558, z: 69.39334}
+    m_Value: {x: -43.87187, y: 5.296444, z: -33.105988}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1343,9 +1346,9 @@ MonoBehaviour:
     m_gridOpacity: 0.5
     m_NearestPlaneToHandleMode: 0
   m_Rotation:
-    m_Target: {x: -0.10740511, y: 0.39459935, z: -0.04651182, w: -0.9113908}
+    m_Target: {x: -0.017194495, y: 0.8899554, z: -0.03366534, w: -0.45453066}
     speed: 2
-    m_Value: {x: -0.10603575, y: 0.39466056, z: -0.045918886, w: -0.91153216}
+    m_Value: {x: -0.017194085, y: 0.8899342, z: -0.03366454, w: -0.4545198}
   m_Size:
     m_Target: 47.50303
     speed: 2
@@ -1432,7 +1435,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Audio
+    - Assets/Asset_PlayingCards/Textures
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1442,7 +1445,7 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 16
   m_LastFolders:
-  - Assets/Audio
+  - Assets/Asset_PlayingCards/Textures
   m_LastFoldersGridSize: 16
   m_LastProjectPath: D:\UnityProject\FYP-game
   m_LockTracker:
@@ -1451,52 +1454,52 @@ MonoBehaviour:
   m_FolderTreeState:
     scrollPos: {x: 0, y: 79}
     m_SelectedIDs:
-    - m_Data: 65052
+    - m_Data: 65000
     m_LastClickedID:
-      m_Data: 65052
+      m_Data: 65000
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 64546
-    - m_Data: 64548
-    - m_Data: 64550
-    - m_Data: 64552
-    - m_Data: 64554
-    - m_Data: 64556
-    - m_Data: 64558
-    - m_Data: 64560
-    - m_Data: 64562
-    - m_Data: 64564
-    - m_Data: 64566
-    - m_Data: 64568
-    - m_Data: 64570
-    - m_Data: 64572
-    - m_Data: 64574
-    - m_Data: 64576
-    - m_Data: 64578
-    - m_Data: 64580
-    - m_Data: 64582
-    - m_Data: 64584
-    - m_Data: 64586
-    - m_Data: 64588
-    - m_Data: 64590
-    - m_Data: 64592
-    - m_Data: 64594
-    - m_Data: 64596
-    - m_Data: 64598
-    - m_Data: 64600
-    - m_Data: 64602
-    - m_Data: 64604
-    - m_Data: 64606
-    - m_Data: 64608
-    - m_Data: 64610
     - m_Data: 64612
     - m_Data: 64614
     - m_Data: 64616
     - m_Data: 64618
     - m_Data: 64620
-    - m_Data: 64978
+    - m_Data: 64622
+    - m_Data: 64624
+    - m_Data: 64626
+    - m_Data: 64628
+    - m_Data: 64630
+    - m_Data: 64632
+    - m_Data: 64634
+    - m_Data: 64636
+    - m_Data: 64638
+    - m_Data: 64640
+    - m_Data: 64642
+    - m_Data: 64644
+    - m_Data: 64646
+    - m_Data: 64648
+    - m_Data: 64650
+    - m_Data: 64652
+    - m_Data: 64654
+    - m_Data: 64656
+    - m_Data: 64658
+    - m_Data: 64660
+    - m_Data: 64662
+    - m_Data: 64664
+    - m_Data: 64666
+    - m_Data: 64668
+    - m_Data: 64670
+    - m_Data: 64672
+    - m_Data: 64674
+    - m_Data: 64676
+    - m_Data: 64678
+    - m_Data: 64680
+    - m_Data: 64682
+    - m_Data: 64684
+    - m_Data: 64686
+    - m_Data: 64688
+    - m_Data: 64972
     - m_Data: 1000000000
-    - m_Data: 2147483647
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1530,44 +1533,45 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 64546
-    - m_Data: 64548
-    - m_Data: 64550
-    - m_Data: 64552
-    - m_Data: 64554
-    - m_Data: 64556
-    - m_Data: 64558
-    - m_Data: 64560
-    - m_Data: 64562
-    - m_Data: 64564
-    - m_Data: 64566
-    - m_Data: 64568
-    - m_Data: 64570
-    - m_Data: 64572
-    - m_Data: 64574
-    - m_Data: 64576
-    - m_Data: 64578
-    - m_Data: 64580
-    - m_Data: 64582
-    - m_Data: 64584
-    - m_Data: 64586
-    - m_Data: 64588
-    - m_Data: 64590
-    - m_Data: 64592
-    - m_Data: 64594
-    - m_Data: 64596
-    - m_Data: 64598
-    - m_Data: 64600
-    - m_Data: 64602
-    - m_Data: 64604
-    - m_Data: 64606
-    - m_Data: 64608
-    - m_Data: 64610
     - m_Data: 64612
     - m_Data: 64614
     - m_Data: 64616
     - m_Data: 64618
     - m_Data: 64620
+    - m_Data: 64622
+    - m_Data: 64624
+    - m_Data: 64626
+    - m_Data: 64628
+    - m_Data: 64630
+    - m_Data: 64632
+    - m_Data: 64634
+    - m_Data: 64636
+    - m_Data: 64638
+    - m_Data: 64640
+    - m_Data: 64642
+    - m_Data: 64644
+    - m_Data: 64646
+    - m_Data: 64648
+    - m_Data: 64650
+    - m_Data: 64652
+    - m_Data: 64654
+    - m_Data: 64656
+    - m_Data: 64658
+    - m_Data: 64660
+    - m_Data: 64662
+    - m_Data: 64664
+    - m_Data: 64666
+    - m_Data: 64668
+    - m_Data: 64670
+    - m_Data: 64672
+    - m_Data: 64674
+    - m_Data: 64676
+    - m_Data: 64678
+    - m_Data: 64680
+    - m_Data: 64682
+    - m_Data: 64684
+    - m_Data: 64686
+    - m_Data: 64688
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1599,11 +1603,12 @@ MonoBehaviour:
     m_LastClickedEntityId:
       m_Data: 0
     m_HadKeyboardFocusLastEvent: 1
-    m_ExpandedInstanceIDs: []
+    m_ExpandedInstanceIDs:
+    - m_Data: 54892
     m_RenameOverlay:
       m_UserAcceptedRename: 0
-      m_Name: RandomMusicPlayer
-      m_OriginalName: RandomMusicPlayer
+      m_Name: Deck06
+      m_OriginalName: Deck06
       m_EditFieldRect:
         serializedVersion: 2
         x: 0
@@ -1611,7 +1616,7 @@ MonoBehaviour:
         width: 0
         height: 0
       m_UserData:
-        m_Data: 65338
+        m_Data: 134400
       m_IsWaitingForDelay: 0
       m_IsRenaming: 0
       m_OriginalEventType: 0

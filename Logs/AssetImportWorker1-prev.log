@@ -1,11 +1,22 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.4/staging' branch; Version is '6000.4.4f1 (360f97ecca93) revision 3542935'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Tiong1824" at "2026-12-26T04:38:16.0971685Z"
 OS: 'Windows 11  (10.0.26200) Professional' Language: 'en' Physical Memory: 32693 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-04T03:20:49Z
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Tiong1824" at "2026-12-04T03:20:49.6900563Z"
+Date: 2026-12-26T04:38:16Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 20232, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.4.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              667fc0f8628e4d5b8065e40097082516
+  Correlation Id:          629635ee6c8a4d757a2af897914e5173
+  External correlation Id: 5431427997735699720
+  Machine Id:              A1s0c6fEpTDN7KDylYhhwDTqc9o=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Tiong1824" (connect: 0.00s, validation: 0.00s, handshake: 0.06s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Tiong1824-notifications" at "2026-12-26T04:38:16.154699Z"
+[Licensing::Module] Licensing Background thread has ended after 0.06s
 
 COMMAND LINE ARGUMENTS:
 D:\Unity\Hub\Editor\6000.4.4f1\Editor\Unity.exe
@@ -19,7 +30,7 @@ D:/UnityProject/FYP-game
 -logFile
 Logs/AssetImportWorker1.log
 -srvPort
-56719
+65025
 -licensingIpc
 LicenseClient-Tiong1824
 -force-d3d12
@@ -68,35 +79,24 @@ D:/UnityProject/FYP-game
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [6872]  Target information:
+Player connection [16592]  Target information:
 
-Player connection [6872]  * "[IP] 192.168.1.13 [Port] 0 [Flags] 2 [Guid] 2242244530 [EditorId] 2242244530 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-ENL0ACT) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [16592]  * "[IP] 192.168.1.11 [Port] 0 [Flags] 2 [Guid] 1456463190 [EditorId] 1456463190 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-ENL0ACT) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [6872] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [6872] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [16592] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [16592] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 5
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
 Library Redirect Path: Library/
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 12824, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.1.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
-[Licensing::Module] LicensingClient has failed validation; ignoring
-[Licensing::Client] Handshaking with LicensingClient:
-  Version:                 1.19.0+4cc3dda
-  Session Id:              71aa0eee23ed4997ac31eb74bdc06e9e
-  Correlation Id:          acb08c5957cb06718fbba7c4fb2120bc
-  External correlation Id: 7749091840690106485
-  Machine Id:              A1s0c6fEpTDN7KDylYhhwDTqc9o=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Tiong1824" (connect: 0.00s, validation: 0.00s, handshake: 0.19s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Tiong1824-notifications" at "2026-12-04T03:20:49.8794576Z"
-[Licensing::Module] Licensing Background thread has ended after 0.19s
 [Physics::Module] Selected backend.
 [Physics::Module] Name: PhysX
 [Physics::Module] Id: 0xf2b8ea05
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 10.42 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 6.05 ms, found 5 plugins.
 Initialize engine version: 6000.4.4f1 (360f97ecca93)
 [Subsystems] Discovering subsystems at path D:/Unity/Hub/Editor/6000.4.4f1/Editor/Data/Resources/UnitySubsystems
 [Subsystems] Discovering subsystems at path D:/UnityProject/FYP-game/Assets
@@ -114,12 +114,12 @@ Initialize mono
 Mono path[0] = 'D:/Unity/Hub/Editor/6000.4.4f1/Editor/Data/Managed'
 Mono path[1] = 'D:/Unity/Hub/Editor/6000.4.4f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'D:/Unity/Hub/Editor/6000.4.4f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56660
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56880
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: D:/Unity/Hub/Editor/6000.4.4f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.213791 seconds.
+Registered in 0.000751 seconds.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -127,23 +127,23 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.394 seconds
-Domain Reload Profiling: 2384ms
-	BeginReloadAssembly (249ms)
-	RebuildCommonClasses (393ms)
-	RebuildNativeTypeToScriptingClass (14ms)
-	initialDomainReloadingComplete (270ms)
-	LoadAllAssembliesAndSetupDomain (1062ms)
-		LoadAssemblies (248ms)
-		AnalyzeDomain (1053ms)
-			TypeCache.Refresh (1052ms)
-				TypeCache.ScanAssembly (831ms)
-	FinalizeReload (396ms)
+- Finished resetting the current domain, in  0.386 seconds
+Domain Reload Profiling: 804ms
+	BeginReloadAssembly (113ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (53ms)
+	LoadAllAssembliesAndSetupDomain (202ms)
+		LoadAssemblies (112ms)
+		AnalyzeDomain (192ms)
+			TypeCache.Refresh (191ms)
+				TypeCache.ScanAssembly (179ms)
+	FinalizeReload (387ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (39ms)
-			BeforeProcessingInitializeOnLoad (84ms)
-			ProcessInitializeOnLoadAttributes (113ms)
-			ProcessInitializeOnLoadMethodAttributes (98ms)
+			InitializePlatformSupportModulesInManaged (44ms)
+			BeforeProcessingInitializeOnLoad (91ms)
+			ProcessInitializeOnLoadAttributes (107ms)
+			ProcessInitializeOnLoadMethodAttributes (80ms)
 Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
 ========================================================================
 Worker process is ready to serve import requests
@@ -211,155 +211,75 @@ Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInter
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.903 seconds
-Domain Reload Profiling: 2780ms
-	BeginReloadAssembly (211ms)
-		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (39ms)
-	RebuildCommonClasses (38ms)
+- Finished resetting the current domain, in  1.052 seconds
+Domain Reload Profiling: 1819ms
+	BeginReloadAssembly (180ms)
+		DisableScriptedObjects (6ms)
+		CreateAndSetChildDomain (28ms)
+	RebuildCommonClasses (39ms)
 	RebuildNativeTypeToScriptingClass (13ms)
-	initialDomainReloadingComplete (68ms)
-	LoadAllAssembliesAndSetupDomain (1546ms)
-		LoadAssemblies (1091ms)
-		AnalyzeDomain (565ms)
-			TypeCache.Refresh (477ms)
-				TypeCache.ScanAssembly (462ms)
-			BuildScriptInfoCaches (72ms)
-			ResolveRequiredComponents (13ms)
-	FinalizeReload (903ms)
+	initialDomainReloadingComplete (63ms)
+	LoadAllAssembliesAndSetupDomain (472ms)
+		LoadAssemblies (305ms)
+		AnalyzeDomain (268ms)
+			TypeCache.Refresh (177ms)
+				TypeCache.ScanAssembly (163ms)
+			BuildScriptInfoCaches (76ms)
+			ResolveRequiredComponents (14ms)
+	FinalizeReload (1052ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (165ms)
-			ProcessInitializeOnLoadAttributes (401ms)
-			ProcessInitializeOnLoadMethodAttributes (88ms)
-			AfterProcessingInitializeOnLoad (3ms)
-		AwakeInstancesAfterBackupRestoration (9ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (182ms)
+			ProcessInitializeOnLoadAttributes (500ms)
+			ProcessInitializeOnLoadMethodAttributes (111ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
 WARNING: Shader Unsupported: 'Hidden/Builtin_TerrainVisualization' - All subshaders removed
 WARNING: Shader Did you use #pragma only_renderers and omit this platform?
 WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
 Unloading 49 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6876 unused Assets / (9.8 MB). Loaded Objects now: 7781.
-Memory consumption went from 177.9 MB to 168.0 MB.
-Total: 11.031200 ms (FindLiveObjects: 1.092300 ms CreateObjectMapping: 0.853900 ms MarkObjects: 5.105100 ms  DeleteObjects: 3.977100 ms)
+Unloading 6878 unused Assets / (12.1 MB). Loaded Objects now: 7783.
+Memory consumption went from 179.7 MB to 167.6 MB.
+Total: 15.084800 ms (FindLiveObjects: 0.945300 ms CreateObjectMapping: 1.057500 ms MarkObjects: 6.977300 ms  DeleteObjects: 6.102100 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 381798.700307 seconds.
-  path: Assets/VNB - Home Set/Prefabs/Gaming Room/Poster 2.prefab
-  importAddress: Guid(15e1c72451ce9ae4cb927e3b5c1be231) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/VNB - Home Set/Prefabs/Gaming Room/Poster 2.prefab using Guid(15e1c72451ce9ae4cb927e3b5c1be231) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '9566516cc55e0f82fe0c5caa3da67852') in 0.6078209 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=322180f44ac79e5a51ea3231ab0a3a04 DependenciesID=7c477d0e348b85bfa8ebb4f7e5d400f0 StaticDependenciesID=1cb4b41e53bb3074e06b0d9df1fadfda 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
+  Time since last request: 2287563.200094 seconds.
+  path: Assets/Task4Images/1.png
+  importAddress: Guid(6a975701a28287545affd2bab41b27d5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Task4Images/1.png using Guid(6a975701a28287545affd2bab41b27d5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '235521a3b6e04db7d293fd305bd8ece4') in 0.1342486 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1f75b600ab7b6af9bd700eb3dc46054a DependenciesID=699afe72bb8a6a901d89138458e09f01 StaticDependenciesID=cee528f7ee65e8ad56759de771eea03c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000047 seconds.
-  path: Assets/VNB - Home Set/Prefabs/Gaming Room/Poster 1.prefab
-  importAddress: Guid(50a819f9a61b011468af9be27ed7c540) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/VNB - Home Set/Prefabs/Gaming Room/Poster 1.prefab using Guid(50a819f9a61b011468af9be27ed7c540) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '57883627e25900243cb42da18957be39') in 0.0139549 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=10c0026f4b696283fbe1d1878c660198 DependenciesID=7fd40838a1693fd21a0a6074f84e4341 StaticDependenciesID=e1f529690421e65f5d148aaa7fd5e0f2 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000035 seconds.
-  path: Assets/VNB - Home Set/Prefabs/Gaming Room/Table (Modern).prefab
-  importAddress: Guid(7338b7b69c16ddd4fa93bc18029f077b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/VNB - Home Set/Prefabs/Gaming Room/Table (Modern).prefab using Guid(7338b7b69c16ddd4fa93bc18029f077b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'be3b097cc6183a7592eb79cc68ed6b22') in 0.0094853 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a9c13533eda98e2f9c81ca65573ffb1f DependenciesID=ac662c9461baf4e0b0c0b60b168393e8 StaticDependenciesID=04d54703fdb036d406c0ae3f3ca574e8 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/VNB - Home Set/Prefabs/Gaming Room/Radio.prefab
-  importAddress: Guid(90da3bf955156754288826e1c6e230c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/VNB - Home Set/Prefabs/Gaming Room/Radio.prefab using Guid(90da3bf955156754288826e1c6e230c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'e1e5a272323cb3950ebd330aaee6379b') in 0.0098505 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9ef8eb6e5a99ef8393a5bd6bfaad5f11 DependenciesID=ecbf5c3899c6246f0c6b8d9bdfc18b5c StaticDependenciesID=fde006b20b8679c5e96c7101cc73f611 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/VNB - Home Set/Prefabs/Gaming Room/Puff.prefab
-  importAddress: Guid(5362424a164faab4ab2695e5532b3d4a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/VNB - Home Set/Prefabs/Gaming Room/Puff.prefab using Guid(5362424a164faab4ab2695e5532b3d4a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '0e56503cda9cc574dde5a8faaa8ff3e9') in 0.0089153 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dc0fbef3ae92111554c8f3f1c5e9e7b5 DependenciesID=f172aae91543affa1751afca6b25fe09 StaticDependenciesID=e50aac727303b6841e936cb5c1176634 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 8.065103 seconds.
-  path: Assets/ThreeBox/Match3D Object Pack - Fruits and Vegetables/Resources/Prefabs/Vegetables/Cucumber.prefab
-  importAddress: Guid(791f3cfbd05e2554d9caf21f58ba0f91) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/ThreeBox/Match3D Object Pack - Fruits and Vegetables/Resources/Prefabs/Vegetables/Cucumber.prefab using Guid(791f3cfbd05e2554d9caf21f58ba0f91) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'c14708a87f9a5b5ae9dad1e38bee7041') in 0.0232439 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8992aad3ae3ece9dfa0618155cebd961 DependenciesID=5c45d80d4897298f4b6ef231937abecc StaticDependenciesID=acfdc1b7891244a5ea54f636ce616bea 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/ThreeBox/Match3D Object Pack - Fruits and Vegetables/Resources/Prefabs/Vegetables/Tomato.prefab
-  importAddress: Guid(d0a8afe7d9ef50448a04cb5ad14ccac0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/ThreeBox/Match3D Object Pack - Fruits and Vegetables/Resources/Prefabs/Vegetables/Tomato.prefab using Guid(d0a8afe7d9ef50448a04cb5ad14ccac0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'f411a2d3f5ee6b64b71a8b5b3f3f42f6') in 0.0175997 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e9fc2c65989f7babf312fc4af430a84c DependenciesID=64236c53e64d4f5d56b7d05a5db1586b StaticDependenciesID=a5cfb7636f95717537183dc21bf238a1 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
-
-========================================================================
-Received Import Request.
-  Time since last request: 233.829701 seconds.
-  path: Assets/Audio/5336551957069824.wav
-  importAddress: Guid(b9a10607e0463894a8b272cd408e8278) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Audio/5336551957069824.wav using Guid(b9a10607e0463894a8b272cd408e8278) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '66f2baab9c897cb1a0106810c4d94f99') in 0.0631235 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=85c4edb956b31efc73d49f98baafaf3d DependenciesID=9a64ebe0879d76f17426a0fbc209798b StaticDependenciesID=140718e7e1afc97a1524c33269eb8c28 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000033 seconds.
-  path: Assets/Audio/typing-error.mp3
-  importAddress: Guid(b35cf4ec6c1fed44ca8722242e91d1c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Audio/typing-error.mp3 using Guid(b35cf4ec6c1fed44ca8722242e91d1c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '8cac78ab237a4672131e7fddc2fea1ad') in 0.0065365 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3c1681237f71618fa243cbc6ecb53d4b DependenciesID=77cc083354e367724345db4dc9fa3048 StaticDependenciesID=3410e377ff9079e7d7eb8b2eba81492b 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+  Time since last request: 0.000030 seconds.
+  path: Assets/Task4Images/11.png
+  importAddress: Guid(b393695ec9207474c8cd600d3bc1a65f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Task4Images/11.png using Guid(b393695ec9207474c8cd600d3bc1a65f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5f8bc1ed727942e1b77682d06da55cb4') in 0.0102332 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8a67928b431405eaba2c3751f2e58fcb DependenciesID=013773b676d77df7a1ed714bfa64bcc6 StaticDependenciesID=24438309e6082330748e7894a1b45c21 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000024 seconds.
-  path: Assets/Audio/keyboard-single-click.mp3
-  importAddress: Guid(09984e3def970e64190f37dea6c8b8e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Audio/keyboard-single-click.mp3 using Guid(09984e3def970e64190f37dea6c8b8e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'b89b855298f1a058d66859268e2e6745') in 0.0061941 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d7a73bbaa99b4e56df4960787b0c53f3 DependenciesID=d276f8fcd9696d7309a517d80006a01a StaticDependenciesID=b83231084e5c8600e5c18bb061303f3b 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.756865 seconds.
-  path: Assets/Audio/5927884530778112.wav
-  importAddress: Guid(c97bc8c21bc470a4a9ba6c6d50f9e8f7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Audio/5927884530778112.wav using Guid(c97bc8c21bc470a4a9ba6c6d50f9e8f7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3a3c34eaca1215f4c924c78c77fac364') in 0.094614 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=13d6a3292126f5e067ba29296df0283a DependenciesID=21b2829232083bcda78b1ed7af7bb1eb StaticDependenciesID=b1be3e60f03f5dfbea1d3fad14c9721d 
+  path: Assets/Task4Images/6.png
+  importAddress: Guid(9126ccb61a3ea6c418efbadfd3d1c6b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Task4Images/6.png using Guid(9126ccb61a3ea6c418efbadfd3d1c6b0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4d5b8a586ff948169f0536aa7792fc11') in 0.0089746 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ae3272831ae1ba9a5d87439aaf818e77 DependenciesID=684878d97af71644ec95fd8ccddd8580 StaticDependenciesID=871e4822cf20f88ed70ba8a6d47acff7 
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000026 seconds.
-  path: Assets/Audio/5538862096580608.wav
-  importAddress: Guid(82dac51b0a9f5d446ae2b82c38621dc1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Audio/5538862096580608.wav using Guid(82dac51b0a9f5d446ae2b82c38621dc1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '886f22130151881431269af90dc90c25') in 0.0046743 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eeab651f08bf11e07b94a2c89ac8bc96 DependenciesID=a9918eb876b5c9ea06c1d9fba57394d1 StaticDependenciesID=b426f562aa61fb95d8c410b4779c4ffe 
+  Time since last request: 0.000014 seconds.
+  path: Assets/Task4Images/2.png
+  importAddress: Guid(a701eee2d5d08094e90495d1d3f90ade) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Task4Images/2.png using Guid(a701eee2d5d08094e90495d1d3f90ade) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '164060236be24714239213d4efe23286') in 0.0107658 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=281c251c5d08b6489bbe3973d40dc558 DependenciesID=cb8a4be1acb44a511039b025a9c3e667 StaticDependenciesID=6c3135a5e92c012381728273bdcc2a14 
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/Audio/typing-error.mp3
-  importAddress: Guid(b35cf4ec6c1fed44ca8722242e91d1c6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Audio/typing-error.mp3 using Guid(b35cf4ec6c1fed44ca8722242e91d1c6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4a3d7a1446f5aad068d981d98377e966') in 0.0060835 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8bba29d2fcf6dda6436665fad4513753 DependenciesID=25e736309babab22b926ad2db28658c6 StaticDependenciesID=47949f4da9c6ab6302174ce06bc5a26b 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 50.450286 seconds.
-  path: Assets/Audio/Track2_Drum_Machine.wav
-  importAddress: Guid(ef437e9460f185044a3e5af9bb534356) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Audio/Track2_Drum_Machine.wav using Guid(ef437e9460f185044a3e5af9bb534356) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'd523f1a7e509fefb346687243991769b') in 0.0083709 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=54725ed25d9411165c341dbc5fe01fc4 DependenciesID=d8bff46f6e53787862afcb49494000c8 StaticDependenciesID=3d55bb4c1170f8c6f6aa8e70734e9fab 
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 1.026838 seconds.
-  path: Assets/Audio/Track3_Drum_Machine.wav
-  importAddress: Guid(cccb87d88dcc17f458183f36bc5769bf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Audio/Track3_Drum_Machine.wav using Guid(cccb87d88dcc17f458183f36bc5769bf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1d27ecac0512adec8a10da81304bdf1e') in 0.0044949 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7f5058ad54f0bc299e18abd5c2c463ee DependenciesID=12efadf74322b2b48218819de3807a78 StaticDependenciesID=73a7fc2942db9b2320714354e400abc4 
+  Time since last request: 0.000017 seconds.
+  path: Assets/Task4Images/10.png
+  importAddress: Guid(ebad6634facdd6a42babc5f09698b010) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Task4Images/10.png using Guid(ebad6634facdd6a42babc5f09698b010) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f79e4596c62b3347a2559f751551b125') in 0.0080599 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7c0ac91bb7ce58c336a47b5a0e1ac07e DependenciesID=63ebb6aa788f927e676526d9930665ed StaticDependenciesID=ee01d071a3d122a6fdf444137815c062 
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
